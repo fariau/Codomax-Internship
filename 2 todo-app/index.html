@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>My tasks</h1>
+    <p id="count" aria-live="polite"></p>
+
+    <form id="add-form">
+      <input id="new-task" type="text" maxlength="200" placeholder="What needs doing?" aria-label="New task" autocomplete="off">
+      <button type="submit" class="primary">Add task</button>
+    </form>
+
+    <nav class="filters" aria-label="Filter tasks">
+      <button data-filter="all">All</button>
+      <button data-filter="active">Active</button>
+      <button data-filter="completed">Completed</button>
+    </nav>
+
+    <ul id="list"></ul>
+    <p id="empty"></p>
+    <button id="clear" class="link">Clear completed</button>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

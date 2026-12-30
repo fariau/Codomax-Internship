@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap');
+
+:root { --bg: #e7ecf3; --paper: #fff; --ink: #17233f; --blue: #2447c6; --rule: #c9d6ee; --red: #c0303f; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 'Bricolage Grotesque', system-ui, sans-serif; }
+header, main { max-width: 960px; margin: auto; padding: 1.25rem; }
+header { display: flex; justify-content: space-between; align-items: center; }
+.brand { font-size: 2rem; font-weight: 700; color: var(--ink); text-decoration: none; }
+.button, button { font: inherit; border: 2px solid var(--blue); border-radius: 6px; padding: .45rem 1rem; background: var(--blue); color: #fff; cursor: pointer; text-decoration: none; }
+.plain { background: transparent; color: var(--blue); }
+.danger { background: var(--red); border-color: var(--red); }
+input, textarea { font: inherit; width: 100%; padding: .65rem .8rem; border: 1px solid #8a9bc0; border-radius: 6px; color: var(--ink); background: var(--paper); }
+:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
+.search { margin-bottom: 1.5rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: 1rem; }
+/* index card: red header line over ruled paper */
+.card { display: flex; flex-direction: column; padding: 1rem; color: inherit; text-decoration: none; overflow-wrap: anywhere; border: 1px solid var(--rule);
+  background: linear-gradient(var(--red), var(--red)) 0 3.4rem / 100% 1px no-repeat, var(--paper); }
+.card:hover { border-color: var(--blue); }
+.card h2 { margin: 0 0 1rem; font-size: 1.15rem; line-height: 1.8rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card p { margin: 0 0 .75rem; height: 4.8rem; overflow: hidden; white-space: pre-wrap; background: repeating-linear-gradient(transparent 0 1.55rem, var(--rule) 1.55rem 1.6rem); }
+.card time { font-size: .85rem; opacity: .7; }
+.sheet { background: var(--paper); padding: 1.5rem; border-top: 4px solid var(--red); overflow-wrap: anywhere; }
+.sheet h1 { margin-top: 0; line-height: 1.2; }
+.body { white-space: pre-wrap; }
+label { display: block; margin-bottom: 1rem; font-weight: 700; }
+textarea { resize: vertical; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.error { color: var(--red); }
+.empty { text-align: center; padding: 3rem 1rem; }

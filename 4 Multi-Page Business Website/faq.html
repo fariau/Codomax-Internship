@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FAQ | Spoke &amp; Spanner</title>
+    <meta name="description" content="Spoke and Spanner, a neighbourhood bicycle repair workshop.">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Figtree:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <a class="logo" href="index.html">Spoke &amp; Spanner</a>
+        <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav id="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a
+                href="faq.html" aria-current="page">FAQ</a><a href="contact.html">Contact</a></nav>
+    </header>
+    <main>
+        <h1>Frequently asked questions</h1>
+        <label for="search">Search questions</label><input id="search" type="search">
+        <details>
+            <summary>Do I need to book?</summary>
+            <p>Booking is best, but you can drop in for punctures.</p>
+        </details>
+        <details>
+            <summary>How long does a repair take?</summary>
+            <p>Small jobs are usually same day. Larger ones take two to three days.</p>
+        </details>
+        <details>
+            <summary>Do you repair e-bikes?</summary>
+            <p>We handle brakes, wheels and tyres, but not motors or batteries.</p>
+        </details>
+        <details>
+            <summary>How can I pay?</summary>
+            <p>Cash or card when you collect the bike.</p>
+        </details>
+        <details>
+            <summary>What if more work is needed?</summary>
+            <p>We contact you and wait for your approval first.</p>
+        </details>
+        <p id="none" hidden>No matching questions. <a href="contact.html">Ask us directly</a>.</p>
+    </main>
+    <footer>Spoke &amp; Spanner is a demo business made for a web development project.</footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

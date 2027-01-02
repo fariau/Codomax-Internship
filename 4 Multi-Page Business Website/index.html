@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home | Spoke &amp; Spanner</title>
+    <meta name="description" content="Spoke and Spanner, a neighbourhood bicycle repair workshop.">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Figtree:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <a class="logo" href="index.html">Spoke &amp; Spanner</a>
+        <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav id="nav"><a href="index.html" aria-current="page">Home</a><a href="#about">About</a><a
+                href="#services">Services</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>Your bike, fixed and back on the road.</h1>
+            <p>Honest repairs, clear prices and a call before we do any extra work.</p>
+            <a class="btn" href="#contact">Book a repair</a>
+            <a href="#services">See prices</a>
+        </section>
+        <section class="grid">
+            <div>
+                <h2>Clear prices</h2>
+                <p>Every job is listed, so you can estimate the cost before you visit.</p>
+            </div>
+            <div>
+                <h2>Quick turnaround</h2>
+                <p>Most punctures and brake jobs are ready the same day.</p>
+            </div>
+            <div>
+                <h2>All kinds of bikes</h2>
+                <p>Commuters, road, mountain and children’s bikes.</p>
+            </div>
+        </section>
+        <section id="about">
+            <h2>About the workshop</h2>
+            <p>We started Spoke &amp; Spanner so riders could get a straight answer about what their bike needs.</p>
+
+            <h3>How a repair works</h3>
+            <ol>
+                <li>You book online or drop in.</li>
+                <li>We check the bike and confirm the price.</li>
+                <li>We repair and test ride it.</li>
+                <li>We message you when it’s ready.</li>
+            </ol>
+        </section>
+        <section id="services">
+            <h2>Services and prices</h2>
+            <p>Tick the jobs you need to get an estimate.</p>
+            <div class="filters"><button data-f="all" aria-pressed="true">All</button><button data-f="wheels"
+                    aria-pressed="false">Wheels</button><button data-f="brakes"
+                    aria-pressed="false">Brakes</button><button data-f="drivetrain"
+                    aria-pressed="false">Drivetrain</button></div>
+            <div class="ticket"><label class="row" data-type="wheels"><input type="checkbox" value="12"><span>Puncture
+                        repair</span><b>$12</b></label><label class="row" data-type="wheels"><input type="checkbox"
+                        value="20"><span>Wheel truing</span><b>$20</b></label><label class="row"
+                    data-type="brakes"><input type="checkbox" value="18"><span>Brake
+                        adjustment</span><b>$18</b></label><label class="row" data-type="brakes"><input type="checkbox"
+                        value="28"><span>Brake pad replacement</span><b>$28</b></label><label class="row"
+                    data-type="drivetrain"><input type="checkbox" value="22"><span>Gear
+                        tuning</span><b>$22</b></label><label class="row" data-type="drivetrain"><input type="checkbox"
+                        value="30"><span>Chain replacement</span><b>$30</b></label>
+                <p class="total" aria-live="polite">Estimate: <b id="total">$0</b></p>
+            </div>
+            <a class="btn" href="#contact">Book a repair</a>
+        </section>
+        <section id="faq">
+            <h2>Frequently asked questions</h2>
+            <label for="search">Search questions</label><input id="search" type="search">
+            <details>
+                <summary>Do I need to book?</summary>
+                <p>Booking is best, but you can drop in for punctures.</p>
+            </details>
+            <details>
+                <summary>How long does a repair take?</summary>
+                <p>Small jobs are usually same day. Larger ones take two to three days.</p>
+            </details>
+            <details>
+                <summary>Do you repair e-bikes?</summary>
+                <p>We handle brakes, wheels and tyres, but not motors or batteries.</p>
+            </details>
+            <details>
+                <summary>How can I pay?</summary>
+                <p>Cash or card when you collect the bike.</p>
+            </details>
+            <details>
+                <summary>What if more work is needed?</summary>
+                <p>We contact you and wait for your approval first.</p>
+            </details>
+            <p id="none" hidden>No matching questions. <a href="#contact">Ask us directly</a>.</p>
+        </section>
+        <section id="contact">
+            <h2>Book a repair</h2>
+            <p>Tell us about your bike and we’ll reply by email.</p>
+            <form name="contact" method="POST" data-netlify="true" netlify-honeypot="company">
+                <input type="hidden" name="form-name" value="contact">
+                <p hidden><label>Leave empty <input name="company"></label></p>
+                <label for="name">Name</label><input id="name" name="name" autocomplete="name" required>
+                <label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"
+                    required>
+                <label for="jobs">Selected jobs</label><input id="jobs" name="jobs" readonly
+                    placeholder="Tick jobs under Services">
+                <label for="message">What’s wrong with the bike?</label><textarea id="message" name="message" rows="5"
+                    minlength="10" required></textarea>
+                <button class="btn">Send request</button>
+                <p id="status" role="status"></p>
+            </form>
+            <h3>Visit us (sample details)</h3>
+            <p>12 Example Street<br>Phone: 000 0000000<br>Monday to Saturday, 9am to 6pm</p>
+        </section>
+    </main>
+    <footer>Spoke &amp; Spanner is a demo business made for a web development project.</footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

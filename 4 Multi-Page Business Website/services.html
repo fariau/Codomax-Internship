@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Services | Spoke &amp; Spanner</title>
+    <meta name="description" content="Spoke and Spanner, a neighbourhood bicycle repair workshop.">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Figtree:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <a class="logo" href="index.html">Spoke &amp; Spanner</a>
+        <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav id="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html"
+                aria-current="page">Services</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+    </header>
+    <main>
+        <h1>Services and prices</h1>
+        <p>Tick the jobs you need to get an estimate.</p>
+        <div class="filters"><button data-f="all" aria-pressed="true">All</button><button data-f="wheels"
+                aria-pressed="false">Wheels</button><button data-f="brakes" aria-pressed="false">Brakes</button><button
+                data-f="drivetrain" aria-pressed="false">Drivetrain</button></div>
+        <div class="ticket"><label class="row" data-type="wheels"><input type="checkbox" value="12"><span>Puncture
+                    repair</span><b>$12</b></label><label class="row" data-type="wheels"><input type="checkbox"
+                    value="20"><span>Wheel truing</span><b>$20</b></label><label class="row" data-type="brakes"><input
+                    type="checkbox" value="18"><span>Brake adjustment</span><b>$18</b></label><label class="row"
+                data-type="brakes"><input type="checkbox" value="28"><span>Brake pad
+                    replacement</span><b>$28</b></label><label class="row" data-type="drivetrain"><input type="checkbox"
+                    value="22"><span>Gear tuning</span><b>$22</b></label><label class="row"
+                data-type="drivetrain"><input type="checkbox" value="30"><span>Chain
+                    replacement</span><b>$30</b></label>
+            <p class="total" aria-live="polite">Estimate: <b id="total">$0</b></p>
+        </div>
+        <a class="btn" href="contact.html">Book a repair</a>
+    </main>
+    <footer>Spoke &amp; Spanner is a demo business made for a web development project.</footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
